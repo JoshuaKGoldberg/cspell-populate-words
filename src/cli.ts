@@ -1,7 +1,7 @@
 import { parseStandardArgv } from "parse-standard-args";
 import { z } from "zod";
 
-import { populateWords } from "./populateWords.js";
+import { populateWords } from "./populateWords.ts";
 
 const settings = {
 	description:

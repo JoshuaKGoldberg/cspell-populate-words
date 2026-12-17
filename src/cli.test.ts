@@ -1,10 +1,10 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 
-import { cli } from "./cli.js";
+import { cli } from "./cli.ts";
 
 const mockPopulateWords = vi.fn();
 
-vi.mock("./populateWords.js", () => ({
+vi.mock("./populateWords.ts", () => ({
 	get populateWords() {
 		return mockPopulateWords;
 	},
@@ -13,7 +13,7 @@ vi.mock("./populateWords.js", () => ({
 const mockError = vi.fn();
 const mockLog = vi.fn();
 
-describe("cli", () => {
+describe(cli, () => {
 	beforeEach(() => {
 		vi.stubGlobal("console", { ...console, error: mockError, log: mockLog });
 	});

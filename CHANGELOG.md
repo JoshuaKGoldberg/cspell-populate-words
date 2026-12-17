@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.3.4](https://github.com/JoshuaKGoldberg/cspell-populate-words/compare/0.3.3...0.3.4) (2026-11-24)
+
+### Bug Fixes
+
+- run cspell without a shell ([#393](https://github.com/JoshuaKGoldberg/cspell-populate-words/issues/393)) ([4e4a1d3](https://github.com/JoshuaKGoldberg/cspell-populate-words/commit/4e4a1d3fc740394db2130a5c46283071a186b348)), closes [#392](https://github.com/JoshuaKGoldberg/cspell-populate-words/issues/392)
+
+## [0.3.3](https://github.com/JoshuaKGoldberg/cspell-populate-words/compare/0.3.2...0.3.3) (2026-11-24)
+
+### Bug Fixes
+
+- bump to create-typescript-app@2.87.18 ([#391](https://github.com/JoshuaKGoldberg/cspell-populate-words/issues/391)) ([077d09f](https://github.com/JoshuaKGoldberg/cspell-populate-words/commit/077d09f89b493224c513d6a2fc276965f8582f36)), closes [#390](https://github.com/JoshuaKGoldberg/cspell-populate-words/issues/390)
+
 ## [0.3.2](https://github.com/JoshuaKGoldberg/cspell-populate-words/compare/0.3.1...0.3.2) (2026-09-20)
 
 ### Bug Fixes
@@ -12,7 +24,7 @@
 
 - **deps:** update dependency cspell to v9 ([#69](https://github.com/JoshuaKGoldberg/cspell-populate-words/issues/69)) ([389a124](https://github.com/JoshuaKGoldberg/cspell-populate-words/commit/389a1246b04b95231fc49780fccafccaada27cb1))
 
-# [0.3.0](https://github.com/JoshuaKGoldberg/cspell-populate-words/compare/0.2.2...0.3.0) (2024-12-21)
+## [0.3.0](https://github.com/JoshuaKGoldberg/cspell-populate-words/compare/0.2.2...0.3.0) (2024-12-21)
 
 ### Features
 
@@ -30,7 +42,7 @@
 
 - handle existing file not having words ([cb2f513](https://github.com/JoshuaKGoldberg/cspell-populate-words/commit/cb2f5135c7631b29f9bcac8d6829878b6de31c95))
 
-# 0.2.0 (2024-12-11)
+## 0.2.0 (2024-12-11)
 
 ### Bug Fixes
 
