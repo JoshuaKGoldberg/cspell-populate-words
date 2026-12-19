@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.4.0](https://github.com/JoshuaKGoldberg/cspell-populate-words/compare/0.3.4...0.4.0) (2026-12-19)
+
+### Features
+
+- use parse-standard-args for CLI parsing ([#389](https://github.com/JoshuaKGoldberg/cspell-populate-words/issues/389)) ([5460acd](https://github.com/JoshuaKGoldberg/cspell-populate-words/commit/5460acd41bc763b7c7c8055ea128d89036e4c70d)), closes [#388](https://github.com/JoshuaKGoldberg/cspell-populate-words/issues/388)
+
 ## [0.3.4](https://github.com/JoshuaKGoldberg/cspell-populate-words/compare/0.3.3...0.3.4) (2026-11-24)
 
 ### Bug Fixes
