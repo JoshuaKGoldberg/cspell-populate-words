@@ -27,6 +27,5 @@
   ],
   "projectName": "cspell-populate-words",
   "projectOwner": "JoshuaKGoldberg",
-  "repoType": "github",
-  "commitConvention": "angular"
+  "repoType": "github"
 }
